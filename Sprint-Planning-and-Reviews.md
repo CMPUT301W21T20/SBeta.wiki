@@ -9,18 +9,10 @@
 5. Set up firestore. 
 
 **Planning**
-
-Brian:
-
-Dayu:
-
-Hao:
-
-Siyuan:
-
-Xiang:
-
-Zihan
+* Siyuan: Create the firestore database.
+* Brian, Siyuan: path 1 in the updated storyboard.
+* Dayu, Hao: path 2 in the updated storyboard.
+* Xiang, Zihan: path 3 in the updated storyboard.
 
 ### 09 March (D-10)
 

@@ -1,4 +1,4 @@
-1. **Addressing Feedback**: Removed the log-in process. No username and passwords will be prompted. Instead, the log-in page checks for a local "`config.txt`" file.
+1. **Addressing Feedback**: Removed the log-in process. No username and passwords will be prompted. Instead, the log-in page checks for a local `config.txt` file.
 2. **[Code Base of Prototype](https://github.com/CMPUT301W21T20/SBeta)**
 3. **Code Documentation**
 4. **Test Cases**

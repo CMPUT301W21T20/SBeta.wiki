@@ -1,6 +1,6 @@
 1. **Addressing Feedback**: Removed the log-in process. No username and passwords will be prompted. Instead, the log-in page checks for a local `config.txt` file.
 2. **[Code Base of Prototype](https://github.com/CMPUT301W21T20/SBeta)**
-3. **Code Documentation**
+3. **[Code Documentation](https://github.com/CMPUT301W21T20/SBeta/tree/project/javadocs)**
 4. **Test Cases**
 5. **Object-Oriented Design**:Please see the [updated UML class diagram](https://github.com/CMPUT301W21T20/SBeta/tree/project/doc).
 6. **Product Backlog**: Please see the [updated product backlog](https://github.com/CMPUT301W21T20/SBeta/projects/1)

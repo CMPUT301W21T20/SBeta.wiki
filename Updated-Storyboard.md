@@ -1,0 +1,1 @@
+![Storyboard](https://github.com/CMPUT301W21T20/SBeta/blob/mid-pointcheck/doc/301%20stroyboard%20final%20version.png)

@@ -25,5 +25,13 @@
 3. Create test cases.
 
 ### 16 March (D-3)
+**Review**
+1. Demoed our program to our TA. Was advised to [remove the username and passwords](https://github.com/CMPUT301W21T20/SBeta/issues/50) in the log-in process. This issue has been [resolved](https://github.com/CMPUT301W21T20/SBeta/pull/47).
+2. Group reviewed our progress so far and made some adjustments in our design.
+
+**Planning**
+1. Priority be put into testing and documentation. Make sure what we have so far is bug-free.
+2. Work on their individual part further.
+3. To be discussed in next meeting: Refactor the User class.
 
 ### D-Day: Friday, 19 March 2021, 4:00 PM

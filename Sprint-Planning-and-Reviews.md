@@ -34,4 +34,11 @@
 2. Work on their individual part further.
 3. To be discussed in next meeting: Refactor the User class.
 
-### D-Day: Friday, 19 March 2021, 4:00 PM
+### 23 March
+**Review**
+1. Demoed our program and other deliverables to our TA. Was advised to adding more unit testing method. But to do that, some implementations may require refactoring.
+2. Given the mistake in our merging in the previous phase, we had a discussion about git workflows: work on your branch -> pull and merge main into your own branch -> deal with merge conflicts and do testing, make sure nothing breaks -> make a pull request
+
+**Planning**
+1. Make plans for the rest of the tasks to be implemented. Details can be found [here](https://github.com/CMPUT301W21T20/SBeta/blob/mid-pointcheck/doc/tasks.png).
+2. Set more deadlines and meetings to merge our work together. 

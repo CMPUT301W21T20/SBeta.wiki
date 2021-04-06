@@ -42,3 +42,22 @@
 **Planning**
 1. Make plans for the rest of the tasks to be implemented. Details can be found [here](https://github.com/CMPUT301W21T20/SBeta/blob/mid-pointcheck/doc/tasks.png).
 2. Set more deadlines and meetings to merge our work together. 
+
+### 30 March
+**Review**
+1. Demoed our program so far to our TA. 
+2. Group reviewed our progress so far.
+
+**Planning**
+1. Everyone should try to finish and integrate their part by next week's meeting.
+
+### 06 April
+**Review**
+1. We have "Minimum # of trials" when creating a new experiment. But we don't seem to be enforcing this minimum # of trials.
+2. Still missing the details page for specific trials. i..e when I click on a specific trial, there should be a page of info about this trial.
+3. In the Manual add a new trial page, the experiment name is always "LabDemo", no matter which experiment I choose. (Never mind it seems that it is the user name)
+4. How are we using the "status" of experiments? Subscribe/unsubscribe, publish/unpublish, ending?
+5. Display experiment, trial info
+6. Partial matching?
+
+**Planning**

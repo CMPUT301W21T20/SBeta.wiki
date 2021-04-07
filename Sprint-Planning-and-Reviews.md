@@ -86,5 +86,7 @@ https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1713968#p4509606
 21. QR code consistent between run and between devices. (Xiang)
 22. Document all your code if possible.
 23. Test cases to be discussed next time.
+
 **Planning**
+
 Next meeting Wed 10 PM MDT.

@@ -60,4 +60,31 @@
 5. Display experiment, trial info
 6. Partial matching?
 
+**IN-MEETING**
+1. How to enforce min number of trials? (Zihan)
+2. Display experiment name and type when adding a new trial. (Zihan)
+3. End experiment confused with sub/unsub experiment. (Siyuan)
+4. Long-press to delete (to be deprecated), remove unpublished experiments. (Dayu)
+5. Search to be modified to hide unpublished experiments. (Hao)
+6. Trial info page (Zihan)
+7. Experiment info on trials page. (Zihan)
+8. Enable transition to trials page in search for experiments. (Hao)
+9. Remove "edit" from the hamburger button. (Zihan)
+10. Owned experiments added to the user in firebase upon adding a new experiment. (Dayu)
+11. My own experiment page to display owned/subscribed experiments. Modify list view adapter to distinguish owned/subscribed experiments. (Brian)
+12. Ignore and statistics coordinating. Add "isIgnored" filed in the trial class. (Dayu, Zihan)
+13. Results of trials over time (to be demoed) (Dayu)
+14. Add a time when adding a new trial (to be merged). (Dayu)
+https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1688192#p4440046
+https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1713968#p4509606
+15. (Optional) Enable scroll (in listview). (Dayu)
+16. Search for user crashed if return no result (Brian).
+17. null location field for new trials to be coordinated. (Siyuan, Zihan)
+18. US 06.04.01 to be fixed (Siyuan)
+19. QR code to be merged (Zihan)
+20. QR code coordinate location (Siyuan, Zihan)
+21. QR code consistent between run and between devices. (Xiang)
+22. Document all your code if possible.
+23. Test cases to be discussed next time.
 **Planning**
+Next meeting Wed 10 PM MDT.

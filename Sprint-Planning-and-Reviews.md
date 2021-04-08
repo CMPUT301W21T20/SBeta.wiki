@@ -63,7 +63,7 @@
 **IN-MEETING**
 1. How to enforce min number of trials? (Zihan)
 2. Display experiment name and type when adding a new trial. (Zihan)
-3. End experiment confused with sub/unsub experiment. (Siyuan)
+3. End experiment confused with sub/unsub experiment. (Siyuan > Solved)
 4. Long-press to delete (to be deprecated), remove unpublished experiments. (Dayu)
 5. Search to be modified to hide unpublished experiments. (Hao)
 6. Trial info page (Zihan)

@@ -90,5 +90,10 @@ https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1713968#p4509606
 **Planning**
 
 Next meeting Wed 10 PM MDT.
-Note: "null" for trials w/o location.
-Bug: Stores owner username and userID in experiments. However, username can change and this field would not be updated.This would result in inconsistency in adding a new trial page and the detailed trial page.
+
+### 07 April
+**Review**
+1. Note: "null" for trials w/o location.
+2. Bug: Stores owner username and userID in experiments. However, the username can change and this field would not be updated. This would result in inconsistency in adding a new trial page and the detailed trial page.
+3. Display region info on the experiment info page.
+4. Remove unnecessary toasts.

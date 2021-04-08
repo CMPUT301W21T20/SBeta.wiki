@@ -61,24 +61,24 @@
 6. Partial matching?
 
 **IN-MEETING**
-1. How to enforce min number of trials? (Zihan)
-2. Display experiment name and type when adding a new trial. (Zihan)
+1. How to enforce min number of trials? (Zihan > solved)
+2. Display experiment name and type when adding a new trial. (Zihan > solved)
 3. End experiment confused with sub/unsub experiment. (Siyuan > Solved)
 4. Long-press to delete (to be deprecated), remove unpublished experiments. (Dayu)
-5. Search to be modified to hide unpublished experiments. (Hao)
-6. Trial info page (Zihan)
-7. Experiment info on trials page. (Zihan)
-8. Enable transition to trials page in search for experiments. (Hao)
-9. Remove "edit" from the hamburger button. (Zihan)
-10. Owned experiments added to the user in firebase upon adding a new experiment. (Dayu)
+5. Search to be modified to hide unpublished experiments. (Hao > Solved)
+6. Trial info page (Zihan > Solved)
+7. Experiment info on trials page. (Zihan > to be fixed)
+8. Enable transition to trials page in search for experiments. (Hao > solved)
+9. Remove "edit" from the hamburger button. (Zihan > solved)
+10. Owned experiments added to the user in firebase upon adding a new experiment. (Dayu > solved)
 11. My own experiment page to display owned/subscribed experiments. Modify list view adapter to distinguish owned/subscribed experiments. (Brian)
 12. Ignore and statistics coordinating. Add "isIgnored" filed in the trial class. (Dayu, Zihan)
-13. Results of trials over time (to be demoed) (Dayu)
-14. Add a time when adding a new trial (to be merged). (Dayu)
+13. Results of trials over time (to be demoed) (Dayu > solved)
+14. Add a time when adding a new trial (to be merged). (Dayu > solved)
 https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1688192#p4440046
 https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1713968#p4509606
-15. (Optional) Enable scroll (in listview). (Dayu)
-16. Search for user crashed if return no result (Brian).
+15. (Optional) Enable scroll (in listview). (Hao > solved)
+16. Search for user crashed if return no result (Brian > solved).
 17. null location field for new trials to be coordinated. (Siyuan, Zihan > Solved) 
 18. US 06.04.01 to be fixed (Siyuan)
 19. QR code to be merged (Zihan)
@@ -94,6 +94,20 @@ Next meeting Wed 10 PM MDT.
 ### 07 April
 **Review**
 1. Note: "null" for trials w/o location.
-2. Bug: Stores owner username and userID in experiments. However, the username can change and this field would not be updated. This would result in inconsistency in adding a new trial page and the detailed trial page.
+2. Bug: Stores owner username and userID in experiments. However, the username can change and this field would not be updated. This would result in inconsistency in adding a new trial page and the detailed trial page. Use user ID to retrieve user name in the users collection. (Zihan)
 3. Display region info on the experiment info page.
-4. Remove unnecessary toasts.
+4. Remove unnecessary toasts. ("This one has date" Dayu)
+5. Rearrange the main page. (make room for experiments).
+
+**In-Meeting**
+
+1. Separate "my own experiments" and "my subscribed experiment". (Brian)
+2. Cannot add a trial if the experiment is ended (Zihan).
+3. Can leave region blank when adding a new experiment. (Hao)
+4. Plot to be fixed for two experiments type.(Dayu)
+5. US 06.04.01 to be fixed (Siyuan).
+6. Location to be fixed in generate QR code. and it needs to push to firebase.
+7. Unit tests. (Trial related: Zihan, User: Siyuan, Experiment: Hao, Dayu)
+
+**Planning**
+8PM MST Thur 8, April

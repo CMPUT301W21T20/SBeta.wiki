@@ -79,7 +79,7 @@ https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1688192#p4440046
 https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1713968#p4509606
 15. (Optional) Enable scroll (in listview). (Dayu)
 16. Search for user crashed if return no result (Brian).
-17. null location field for new trials to be coordinated. (Siyuan, Zihan)
+17. null location field for new trials to be coordinated. (Siyuan, Zihan > Solved) 
 18. US 06.04.01 to be fixed (Siyuan)
 19. QR code to be merged (Zihan)
 20. QR code coordinate location (Siyuan, Zihan)
@@ -90,5 +90,5 @@ https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1713968#p4509606
 **Planning**
 
 Next meeting Wed 10 PM MDT.
-
+Note: "null" for trials w/o location.
 Bug: Stores owner username and userID in experiments. However, username can change and this field would not be updated.This would result in inconsistency in adding a new trial page and the detailed trial page.

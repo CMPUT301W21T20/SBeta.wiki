@@ -91,4 +91,4 @@ https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1713968#p4509606
 
 Next meeting Wed 10 PM MDT.
 
-Bug: Stores owner username and userID in experiments. However, username can change and this field would not be updated.
+Bug: Stores owner username and userID in experiments. However, username can change and this field would not be updated.This would result in inconsistency in adding a new trial page and the detailed trial page.

@@ -110,8 +110,9 @@ Next meeting Wed 10 PM MDT.
 7. Unit tests. (Trial related: Zihan, User: Siyuan, Experiment: Hao, Dayu)
 
 **Planning**
-8PM MST Thur 8, April
+Next Meeting: 8PM MST Thur 8, April
 
+### 08 April
 1. QRCode crash if no arg provided.
 2. Lower case for Latlng in QR/Bar code.
 3. Unit tests. (Trial related: Zihan, User: Siyuan)

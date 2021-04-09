@@ -1,6 +1,7 @@
 * This is the homepage for project part 4 -- Final Checkpoint deliverables.
 * Please be noted that a Google API key is required for the maps related functionalities. For security reasons, it is not shared in the repository. A detailed instruction shall be emailed to our TA.
 * Please be noted that, for the purpose of scanning QRcode/Barcode, our application requires permission to the camera on your device. Please enable it in your settings.
+* Please let us know if you have any issues or comments :)
 1. **Addressing feedback**
 2. **Code Base of prototype**
 3. **Code Documentation**: A Javadoc has been generated [here](https://github.com/CMPUT301W21T20/SBeta/tree/finalCheck/javadoc). 

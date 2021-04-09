@@ -1,9 +1,11 @@
-* This is the homepage for project part 4 -- Final Checkpoint deliverables.
-* Please be noted that a Google API key is required for the maps related functionalities. For security reasons, it is not shared in the repository. A detailed instruction has been emailed to our TA.
+# **Set-Up**
+* Please be noted that a Google API key is required for the map-related functionalities. For security reasons, it is not shared in the repository. A detailed instruction has been emailed to our TA.
 * Please be noted that, for the purpose of scanning QRcode/Barcode, our application requires permission to the camera on your device. Please enable it in your settings.
 * Please let us know if you have any issues or comments :)
+
+# **Project Deliverables**
 1. **Addressing feedback**
-2. **Code Base of prototype**
+2. **[Code Base of prototype](https://github.com/CMPUT301W21T20/SBeta)**
 3. **Code Documentation**: A Javadoc has been generated [here](https://github.com/CMPUT301W21T20/SBeta/tree/finalCheck/javadoc). 
 4. **Test Cases**: Both unit tests and intent tests have been added to our project.
 5. **[Object-Oriented Design](https://github.com/CMPUT301W21T20/SBeta/blob/finalCheck/doc/301uml.pdf)**: Our UML hasn't changed since basic functionalities have already been implemented in project part 3.

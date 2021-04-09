@@ -111,3 +111,5 @@ Next meeting Wed 10 PM MDT.
 
 **Planning**
 8PM MST Thur 8, April
+
+BarCode crash if no arg provided.

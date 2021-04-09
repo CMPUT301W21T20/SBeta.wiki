@@ -112,4 +112,10 @@ Next meeting Wed 10 PM MDT.
 **Planning**
 8PM MST Thur 8, April
 
-BarCode crash if no arg provided.
+1. QRCode crash if no arg provided.
+2. Lower case for Latlng in QR/Bar code.
+3. Unit tests. (Trial related: Zihan, User: Siyuan)
+4. Intent tests: trial activity (Xiang), search user (Zihan), replyQuestions (Hao)
+5. Documentation (Siyuan)
+6. Wiki (Siyuan)
+7. Storyboard (Zihan), UML(Dayu)

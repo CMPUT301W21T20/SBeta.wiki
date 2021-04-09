@@ -12,4 +12,5 @@ SBeta is a team project for CMPUT 301, Winter 2021. The goal is to design and im
 [Project Part 2 -- Preparation](https://github.com/CMPUT301W21T20/SBeta/wiki/Project-Part-2----Preparation)
 
 [Project Part 3 -- Half-Way Checkpoint](https://github.com/CMPUT301W21T20/SBeta/wiki/Project-Part-3----Half-Way-Checkpoint)
+
 [Project Part 4 -- Final Checkpoit](https://github.com/CMPUT301W21T20/SBeta/wiki/Project-Part-4-Final-Checkpoint)

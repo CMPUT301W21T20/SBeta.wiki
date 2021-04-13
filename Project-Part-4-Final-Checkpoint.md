@@ -12,5 +12,5 @@
 6. **Product Backlog**: Please check our [tracker](https://github.com/CMPUT301W21T20/SBeta/projects/1). All user stories are done at this checkpoint.
 7. **[User Interface Mockups and Storyboards](https://github.com/CMPUT301W21T20/SBeta/blob/finalCheck/doc/301%20stroyboard%20finalcheck.png)**
 8. **[Sprint Planning and Reviews](https://github.com/CMPUT301W21T20/SBeta/wiki/Sprint-Planning-and-Reviews)**
-9. **Demonstration**: A video demo of our project will be added here shortly. Stay tuned :D
+9. **Demonstration**: A video demo of our project can be found [here](https://drive.google.com/file/d/1-u-W5p1QLNBTjReXWCHOsxheppi6-NCr/view?usp=sharing) (UofA account required). 
 10. **Tool use**: Git and Github are used with our codebase. Issue tracker and Wiki page are used to track our progress. Google API key is shared in private for security reasons.
